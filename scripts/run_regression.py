@@ -10,6 +10,7 @@ STATIC_TESTS = [
     ("Counter_4bit", ["rtl/counter_4bit.v",      "tb/counter_4bit_tb.v"]),
     ("FSM_Seq_1011", ["rtl/seq_detector_1011.sv","tb/seq_detector_1011_tb.sv"]),
     ("UART_TX",      ["rtl/uart_tx.sv",          "tb/uart_tx_tb.sv"]),
+    ("CSR_Reg_File", ["rtl/reg_file.sv", "tb/reg_file_tb.sv"]),
 ]
 
 CRV_SEEDS = [101, 202, 303, 404, 505, 606, 707, 808, 909, 1010]
