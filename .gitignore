@@ -9,3 +9,5 @@ __pycache__/
 *.hex
 mutated_*
 regression_report.txt
+
+shmoo_results.csv
