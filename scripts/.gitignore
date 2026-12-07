@@ -1,0 +1,11 @@
+# Python virtual environment & cache
+.venv/
+__pycache__/
+
+# Simulation binaries & temporary artifacts
+*.out
+*.vcd
+*.fst
+*.hex
+mutated_*
+regression_report.txt
