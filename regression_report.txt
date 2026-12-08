@@ -1,4 +1,4 @@
-=== Design Validation Regression Report (2026-12-08 08:59:40) ===
+=== Design Validation Regression Report (2026-12-08 09:20:23) ===
 
 [PASS] AND_Gate
 [PASS] Full_Adder
@@ -8,6 +8,7 @@
 [PASS] UART_TX
 [PASS] CSR_Reg_File
 [PASS] Sync_FIFO
+[PASS] AMBA_APB_Slave
 [PASS] ALU_CRV_seed_101
 [PASS] ALU_CRV_seed_202
 [PASS] ALU_CRV_seed_303
@@ -19,4 +20,4 @@
 [PASS] ALU_CRV_seed_909
 [PASS] ALU_CRV_seed_1010
 
-=== Summary: 18/18 Tests Passed ===
+=== Summary: 19/19 Tests Passed ===

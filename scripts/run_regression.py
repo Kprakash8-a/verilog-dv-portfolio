@@ -12,6 +12,7 @@ STATIC_TESTS = [
     ("UART_TX",      ["rtl/uart_tx.sv",          "tb/uart_tx_tb.sv"]),
     ("CSR_Reg_File", ["rtl/reg_file.sv", "tb/reg_file_tb.sv"]),
     ("Sync_FIFO",    ["rtl/sync_fifo.sv",     "tb/tb_sync_fifo.sv"]),
+    ("AMBA_APB_Slave", ["rtl/apb_slave.sv",   "tb/tb_apb_slave.sv"]),
 ]
 
 CRV_SEEDS = [101, 202, 303, 404, 505, 606, 707, 808, 909, 1010]
